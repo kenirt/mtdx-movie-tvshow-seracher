@@ -1,0 +1,60 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+}
+
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0D1321;
+    padding: 15px 10%;
+    color: white;
+    font-family: monospace;
+}
+header span
+{
+    color: #748CAB;
+}
+nav
+{
+    align-items: center;
+    font-size:0.8vw
+}
+
+nav ul li
+{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 5px;
+    
+}
+nav ul li a
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+nav ul li a:hover
+{
+    color: #748CAB;
+    transition: .2s;
+    
+}
+#search
+{
+    background-color: white;
+    border-radius: 25px;
+    size: 10vw;
+    height: 10%;
+    width: 15%;
+    padding: .5em 1em;
+
+}
+main
+{
+    background-color: #1D2D44;
+}

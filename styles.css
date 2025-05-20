@@ -2,6 +2,7 @@
 {
     margin: 0;
     padding: 0;
+
 }
 
 header
@@ -17,6 +18,10 @@ header
 header span
 {
     color: #748CAB;
+}
+header button
+{
+    display: none;
 }
 nav
 {
@@ -44,6 +49,7 @@ nav ul li a:hover
     transition: .2s;
     
 }
+ 
 #search
 {
     background-color: white;
@@ -57,4 +63,55 @@ nav ul li a:hover
 main
 {
     background-color: #1D2D44;
+}
+
+@media (max-width: 940px) {
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: #0D1321;
+        font-size: 20px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav2 nav ul {
+        display: flex;
+    }
+
+    nav ul li {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+ 
+
+    header button {
+        display: block;
+        background-color: transparent;
+        border: none;
+        color: white;
+        font-size: 1.5em;
+        cursor: pointer;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    
+    }
+
+    #search {
+        display: none;
+    }
 }

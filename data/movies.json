@@ -1,0 +1,16 @@
+{
+    "movies":[
+        {
+            "id": 1,
+            "title": "Star Wars Revenge of the Sith",
+            "description": "The saga is complete. \n The evil Darth Sidious enacts his final plan for unlimited power – and the heroic Jedi Anakin Skywalker must choose a side.",
+            "poster": "https://preview.redd.it/star-wars-episode-iii-revenge-of-the-sith-20th-anniversary-v0-avbfwrkjbble1.jpeg?width=1080&crop=smart&auto=webp&s=f4a49244466a16f2977f1c243c8ceef551003b03"
+        },
+        {
+            "id": 2,
+            "title": "Star Wars",
+            "description": "A long time ago in a galaxy far, far away…\n Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+            "poster": "https://i.etsystatic.com/13843833/r/il/46784b/2365711696/il_570xN.2365711696_kixy.jpg"
+        }
+    ]
+}

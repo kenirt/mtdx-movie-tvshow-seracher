@@ -11,6 +11,12 @@
             "title": "Star Wars",
             "description": "A long time ago in a galaxy far, far away…\n Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
             "poster": "https://i.etsystatic.com/13843833/r/il/46784b/2365711696/il_570xN.2365711696_kixy.jpg"
+        },
+        {
+            "id": 3,
+            "title": "The Shining",
+            "description": "The Shining is a 1980 horror film produced and directed by Stanley Kubrick, co-written with novelist Diane Johnson.\n It is based on Stephen King's 1977 novel of the same name. The film stars Jack Nicholson, Shelley Duvall, Scatman Crothers, and Danny Lloyd.",
+            "poster": "https://i.etsystatic.com/13843833/r/il/46784b/2365711696/il_570xN.2365711696_kixy.jpg"
         }
     ]
 }

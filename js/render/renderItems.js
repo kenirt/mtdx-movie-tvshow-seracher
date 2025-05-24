@@ -43,6 +43,17 @@ export async function renderItems(url, query, container, typeName = "item", rend
 
 function defaultRender(item) {
     const div = document.createElement("div");
-    div.textContent = item.title;
+    div.className = "movie-c";
+
+    const img = document.createElement("img");
+    img.src = item.poster || ""; 
+    img.alt = item.title;
+
+    const title = document.createElement("h2");
+    title.textContent = item.title;
+
+    div.appendChild(img);
+    div.appendChild(title);
+
     return div;
 }

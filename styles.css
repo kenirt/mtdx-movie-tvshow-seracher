@@ -67,12 +67,37 @@ main
 
 .movies
 {
-    display: block;
-    color: white;
-    font-size: 3em;
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    text-align: center;
+    gap: 20px;
     padding: 20px;
+}
+.movie-c
+{
+    width: 15%;
+    padding: 10px;
+    text-align: center;
+    font-size: 1vw;
+    box-sizing: border-box;
+    font-family: monospace;
+    color: white;
+    
+}
+.movie-c img
+{
+    width: 100%;
+    aspect-ratio: 2 / 3; 
+    object-fit: cover;
+    border-radius: 6%;
+    display: block;
+}
+.movie-c h2 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    margin-top: 10px;
 }
 
 @media (max-width: 940px) {
@@ -123,5 +148,10 @@ main
 
     #search {
         display: none;
+    }
+    .movie-c {
+        width: 80%;
+        font-size: 4vw;
+        color: white;
     }
 }

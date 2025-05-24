@@ -30,7 +30,7 @@
         <section class="filters">
             <h1>Browse by: </h1>
             <form>
-                <select name="cars" id="cars">
+                <select name="year" id="year-filter">
                   <option value="" disabled selected hidden>YEAR</option>
                   <option value="volvo">2020s</option>
                   <option value="saab">2010s</option>
@@ -39,26 +39,37 @@
                   <option value="volvo">1980s</option>
                   <option value="saab">1970s</option>
                 </select>
-                <select name="cars" id="cars">
+                <select name="genre" id="genre-filter">
                     <option value="" disabled selected hidden>GENRE</option>
-                    <option value="volvo">Volvo</option>
-                    <option value="saab">Saab</option>
-                    <option value="opel">Opel</option>
-                    <option value="audi">Audi</option>
+                    <option value="action">Action</option>
+                    <option value="adventure">Adventure</option>
+                    <option value="crime">Crime</option>
+                    <option value="drama">Drama</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="mystery">Mystery</option>
+                    <option value="thriller">Thriller</option>
+                    <option value="sci-Fi">Sci-Fi</option>
+                    <option value="war">War</option>
+                    <option value="horror">Horror</option>
+
                   </select>
-                  <select name="cars" id="cars">
+                  <select name="rating" id="rating-filter">
                     <option value="" disabled selected hidden>RATING</option>
-                    <option value="volvo">Volvo</option>
-                    <option value="saab">Saab</option>
-                    <option value="opel">Opel</option>
-                    <option value="audi">Audi</option>
+                    <option value="rating5">5+ rating</option>
+                    <option value="rating4">4+ rating</option>
+                    <option value="rating3">3+ rating</option>
+                    <option value="rating2">2+ rating</option>
+                    <option value="rating1">1+ rating</option>
+
                   </select>
-                  <select name="cars" id="cars">
+                  <select name="sort" id="sort-filter">
                     <option value="" disabled selected hidden>SORTING</option>
-                    <option value="volvo">Volvo</option>
-                    <option value="saab">Saab</option>
-                    <option value="opel">Opel</option>
-                    <option value="audi">Audi</option>
+                    <option value="sort-rating-highest">By Rating (Highest First)</option>
+                    <option value="sort-rating-lowest">By Rating (Lowest First)</option>
+                    <option value="sort-alphabetical">Alphabetical (A–Z)</option>
+                    <option value="sort-ualphabetical">Alphabetical (Z–A)</option>
+                    <option value="sort-release-newest">Release Year (Newest First)</option>
+                    <option value="sort-release-oldest">Release Year (Oldest First)</option>
                   </select>
                   <input type="text" placeholder="SEARCH" name="search2" id="search2">
 

@@ -92,6 +92,12 @@ main
     border-radius: 6%;
     display: block;
 }
+.movie-c img:hover
+{
+    outline: 2px solid white;
+
+
+}
 .movie-c h2 {
     white-space: nowrap;
     overflow: hidden;

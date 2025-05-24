@@ -42,8 +42,13 @@ export async function renderItems(url, query, container, typeName = "item", rend
 }
 
 function defaultRender(item) {
+    
     const div = document.createElement("div");
     div.className = "movie-c";
+    div.onclick = function () {
+        window.location.href = `details.html?id=${item.id}`;
+    };
+
 
     const img = document.createElement("img");
     img.src = item.poster || ""; 

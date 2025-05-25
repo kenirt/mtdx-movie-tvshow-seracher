@@ -17,7 +17,7 @@ header
 }
 header span
 {
-    color: #748CAB;
+    color: #4C91FF;
 }
 header button
 {
@@ -45,7 +45,7 @@ nav ul li a
 }
 nav ul li a:hover
 {
-    color: #748CAB;
+    color: #4C91FF;
     transition: .2s;
     
 }
@@ -62,7 +62,7 @@ nav ul li a:hover
 }
 main
 {
-    background-color: #1D2D44;
+    background-color: rgb(17, 19, 23);
 }
 
 .movies
@@ -91,6 +91,7 @@ main
     object-fit: cover;
     border-radius: 6%;
     display: block;
+    cursor: pointer;
 }
 .movie-c img:hover
 {
@@ -122,7 +123,7 @@ main
     border: 0;
     width: 10%;
     height: 1.5vw;
-    background-color:#748CAB;
+    background-color:#4C91FF;
     text-align: center;
     color: white;
 }
@@ -131,7 +132,7 @@ main
     border: 0;
     width: 15%;
     height: 1.5vw;
-    background-color:#748CAB;
+    background-color:#4C91FF;
     text-align: center;
     color: white;
 }
@@ -140,7 +141,270 @@ main
     color: white;
     opacity: 1; 
 }
+ /* details */
+ .movie-page
+{
+    
+    display: flex;
+    
+}
 
+
+#details-pos
+{
+    width: 30%;
+    padding-top: 2%;
+    text-align: center;
+    color: white;
+    font-family: monospace;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+#details-pos button
+{
+    border: 0;
+    width: 50%;
+    height: 2vw;
+    background-color:#4C91FF;
+    text-align: center;
+    color: white;
+    margin-right: 1%;
+    border-radius: 0.8rem;
+    margin-top: 0.5rem
+
+
+}
+#details-pos p
+{
+    font-size: 50px;
+}
+#details-pos img
+{
+    width: 50%;
+    aspect-ratio: 2 / 3; 
+    object-fit: cover;
+    border-radius: 6%;
+    display: block;
+    margin: 0 auto; 
+    cursor: pointer;
+}
+#details-r
+{
+    color: white;
+
+    width: 70%;
+    padding-left: 20px; 
+    text-align: left;
+    padding-top: 1%;
+
+}
+.details-con
+{
+    background-color: #1D1F23;
+    padding: 20px;
+    border-radius: 0.8rem;
+    border: #2E3033 1px solid;
+    margin-top: 1%;
+
+}
+#details-about
+{
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-top: 3%;
+
+
+
+}
+#details-title
+{
+    font-size: 3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.details-header
+{
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top:10px;
+    margin-bottom: 5px;
+}
+#details-genres
+{
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-top: 1rem;
+
+}
+#details-genres button
+{
+    border: 0;
+    width: 8%;
+    height: 1.3vw;
+    background-color:#4C91FF;
+    text-align: center;
+    color: white;
+    margin-right: 1%;
+    border-radius: 20rem;
+    margin-top: 0.5rem
+
+
+}
+
+#details-star-raiting {
+    direction: rtl; 
+    padding-left: 10%;
+    padding-right: 10%;
+}
+#details-star-raiting input {
+    display: none;
+}
+
+#details-star-raiting label {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-image: url("icons/star-icon-un.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+#details-star-raiting input:checked ~ label {
+    background-image: url("icons/star-icon-on.png");
+}
+#details-star-raiting label:hover,
+#details-star-raiting label:hover ~ label {
+    background-image: url("icons/star-icon-on.png");
+
+}
+
+
+#details-review{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+#details-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 80%;
+    margin: 0 auto;
+}
+.galdiv
+{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+
+}
+.grid-image {
+    flex: 1 1 calc(33.33% - 20px); 
+    box-sizing: border-box;
+    padding: 10px;
+}
+#details-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+#show-more-gallery
+{
+    display: block;
+    margin: 16px auto;  
+    padding: 10px 20px;
+    background-color: #4684E8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+#gal-txt
+{
+    padding-left: 10%;
+}
+
+#details-review
+{
+
+}
+#title-c
+{
+    width: 100%;
+    height: 1.5vw;
+    border: none;
+    font-size: 1vw;
+    background-color: #1D1F23;
+    padding: 20px;
+    border-radius: 0.8rem;
+    border: #2E3033 1px solid;
+    margin-top: 1%;
+    color: white;
+
+
+}
+#title-c::placeholder
+{
+    color: white;
+}
+#com-sub
+{
+    display: block;
+    padding: 10px 20px;
+    background-color: #4684E8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+    margin: 1rem;
+    
+}
+#comment-c
+{
+    width: 100%;        
+    height: 7vw;
+    font-size: 1vw;
+    color: white;
+    background-color: #1D1F23;
+    padding: 20px;
+    border-radius: 0.8rem;
+    border: #2E3033 1px solid;
+    margin-top: 1%;
+
+}
+#comment-c::placeholder
+{
+    color: white;
+
+}
+    
+@media (max-width: 640px) {
+    .grid-image
+    {
+        flex-basis: 50%;
+    }
+@media (max-width: 940px) {
+.grid-image
+{
+    flex-basis: 33.33%;
+}
+}
+@media (max-width: 1280px) {
+    .grid-image
+    {
+        flex-basis: 25%;
+    }
+    }
 @media (max-width: 940px) {
     nav {
         width: 100%;
@@ -207,14 +471,75 @@ main
         margin-bottom: 10px;
 
     }
+    .movie-page {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #details-pos, #details-r {
+        width: 90%;
+        padding: 0;
+        text-align: center;
+    }
+
+    #details-pos img {
+        width: 80%;
+    }
+
+    #details-pos p {
+        font-size: 8vw;
+    }
+
+    #details-pos button {
+        width: 80%;
+        height: 10vw;
+        font-size: 4vw;
+    }
+
+    #details-genres button {
+        width: auto;
+        padding: 5px 10px;
+        font-size: 4vw;
+        height: auto;
+    }
+
+    #details-title {
+        font-size: 2rem;
+    }
+
+    .details-header {
+        font-size: 1.5rem;
+    }
+
+    #title-c, #comment-c {
+        font-size: 4vw;
+        height: auto;
+    }
+
+    #com-sub {
+        font-size: 4vw;
+    }
+
+
+    #details-gallery {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .grid-image {
+        flex-basis: 100%;
+    }
+    
 
 #search2
 {
     border: 0;
     width: 100%;
     height: 8vw;
-    background-color:#748CAB;
+    background-color:#4C91FF;
     text-align: center;
     color: white;
 }
 }
+
+

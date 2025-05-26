@@ -24,7 +24,7 @@ const renderDetails = async () => {
             <div id="details-pos">
                 <img src="${movie.poster}" alt="${movie.title}">
                 <h1>${movie.title}</h1>
-                <button>Watch trailer</button>
+                <a href="${movie.trailer}" class="button">Watch trailer</a>
                 <h2 class="details-header">Rating</h2>
                 <div class="details-con">
                     <p class="tak">${movie.rating}/5</p>

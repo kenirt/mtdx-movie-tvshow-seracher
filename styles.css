@@ -238,7 +238,27 @@ main
     margin-top: 0.5rem
 
 
+    
 }
+#details-pos .button
+{
+    font-family: Arial, sans-serif; 
+    font-size: 1rem;
+    border: none;
+    width: 50%;
+    height: 2vw;
+    background-color: #4C91FF;
+    text-align: center;
+    color: white;
+    border-radius: 0.8rem;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 2vw; 
+    user-select: none;
+
+
+}
+#details-pos a
 #details-pos p
 {
     font-size: 50px;
@@ -631,10 +651,11 @@ option:hover
         font-size: 8vw;
     }
 
-    #details-pos button {
+    #details-pos .button {
         width: 80%;
         height: 10vw;
         font-size: 4vw;
+        line-height: 10vw; 
     }
 
     #details-genres button {

@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="nav1" id="nav1">
+    <header class="nav1 content-wrap" id="nav1">
         <h1>Movie <span>Searcher</span></h1>
         <nav >
             <ul>
@@ -27,58 +27,70 @@
 
     </header>
     <main>
-        <section class="filters">
-            <h1>Browse by: </h1>
-            <form>
-                <select name="year" id="year-filter">
-                  <option value="" disabled selected hidden>YEAR</option>
-                  <option value="volvo">2020s</option>
-                  <option value="saab">2010s</option>
-                  <option value="opel">2000s</option>
-                  <option value="audi">1990s</option>
-                  <option value="volvo">1980s</option>
-                  <option value="saab">1970s</option>
-                </select>
-                <select name="genre" id="genre-filter">
-                    <option value="" disabled selected hidden>GENRE</option>
-                    <option value="action">Action</option>
-                    <option value="adventure">Adventure</option>
-                    <option value="crime">Crime</option>
-                    <option value="drama">Drama</option>
-                    <option value="fantasy">Fantasy</option>
-                    <option value="mystery">Mystery</option>
-                    <option value="thriller">Thriller</option>
-                    <option value="sci-Fi">Sci-Fi</option>
-                    <option value="war">War</option>
-                    <option value="horror">Horror</option>
+        <section class="filters content-wrap">
+            <div class="browse-by">
+                <h3>Browse by</h3>
+                <form class="browse-by-container">
+                    <select name="year" id="year-filter">
+                        <option value="" disabled selected hidden>YEAR</option>
+                        <option value="all">All</option>
+                        <option value="volvo">2020s</option>
+                        <option value="saab">2010s</option>
+                        <option value="opel">2000s</option>
+                        <option value="audi">1990s</option>
+                        <option value="volvo">1980s</option>
+                        <option value="saab">1970s</option>
+                    </select>
 
-                  </select>
-                  <select name="rating" id="rating-filter">
-                    <option value="" disabled selected hidden>RATING</option>
-                    <option value="rating5">5+ rating</option>
-                    <option value="rating4">4+ rating</option>
-                    <option value="rating3">3+ rating</option>
-                    <option value="rating2">2+ rating</option>
-                    <option value="rating1">1+ rating</option>
+                    <select name="genre" id="genre-filter">
+                            <option value="" disabled selected hidden>GENRE</option>
+                            <option value="all">All</option>
+                            <option value="action">Action</option>
+                            <option value="adventure">Adventure</option>
+                            <option value="crime">Crime</option>
+                            <option value="drama">Drama</option>
+                            <option value="fantasy">Fantasy</option>
+                            <option value="mystery">Mystery</option>
+                            <option value="thriller">Thriller</option>
+                            <option value="sci-Fi">Sci-Fi</option>
+                            <option value="war">War</option>
+                            <option value="horror">Horror</option>
+                    </select>
 
-                  </select>
-                  <select name="sort" id="sort-filter">
-                    <option value="" disabled selected hidden>SORTING</option>
-                    <option value="sort-rating-highest">By Rating (Highest First)</option>
-                    <option value="sort-rating-lowest">By Rating (Lowest First)</option>
-                    <option value="sort-alphabetical">Alphabetical (A–Z)</option>
-                    <option value="sort-ualphabetical">Alphabetical (Z–A)</option>
-                    <option value="sort-release-newest">Release Year (Newest First)</option>
-                    <option value="sort-release-oldest">Release Year (Oldest First)</option>
-                  </select>
-                  <input type="text" placeholder="SEARCH" name="search2" id="search2">
+                    <select name="rating" id="rating-filter">
+                            <option value="" disabled selected hidden>RATING</option>
+                            <option value="all">All</option>
+                            <option value="rating5">5+ rating</option>
+                            <option value="rating4">4+ rating</option>
+                            <option value="rating3">3+ rating</option>
+                            <option value="rating2">2+ rating</option>
+                            <option value="rating1">1+ rating</option>
+                    </select>
 
+                    <select name="sort" id="sort-filter">
+                            <option value="" disabled selected hidden>SORT</option>
+                            <option value="all">None</option>
+                            <option value="sort-rating-highest">By Rating (Highest First)</option>
+                            <option value="sort-rating-lowest">By Rating (Lowest First)</option>
+                            <option value="sort-alphabetical">Alphabetical (A–Z)</option>
+                            <option value="sort-ualphabetical">Alphabetical (Z–A)</option>
+                            <option value="sort-release-newest">Release Year (Newest First)</option>
+                            <option value="sort-release-oldest">Release Year (Oldest First)</option>
+                    </select>
+                </form>
+            </div>
+            <div class="find-movie">
+                <h3>Find a movie</h3>
+                <input type="text" placeholder="SEARCH" name="movie-search" id="movie-search">
+            </div>
         </section>
-        <section class="movies">
+        <section class="movies content-wrap">
 
         </section>
     </main>
-    
+    <footer>
+        <p>© 2025 Movie Searcher. All rights reserved.</p>
+    </footer>
 </body>
 
 <script src="script1.js"></script>

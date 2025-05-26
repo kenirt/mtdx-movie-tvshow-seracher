@@ -8,5 +8,5 @@ function renderMovies(query = "") {
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-    setupSearch('#search', renderMovies);
+    setupSearch('#movie-search', renderMovies);
 });

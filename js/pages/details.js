@@ -16,7 +16,7 @@ const renderDetails = async () => {
         ).join('');
 
     const showMoreBtn = movie.gallery.length > galleryLimit
-        ? `<button id="show-more-gallery">Pokaż więcej</button>`
+        ? `<button id="show-more-gallery">Show more</button>`
         : '';
 
     const template = `
@@ -25,9 +25,9 @@ const renderDetails = async () => {
                 <img src="${movie.poster}" alt="${movie.title}">
                 <h1>${movie.title}</h1>
                 <button>Watch trailer</button>
-                <h2 class="details-header">Ocena</h2>
+                <h2 class="details-header">Rating</h2>
                 <div class="details-con">
-                    <p class="tak">${movie.raiting}/5</p>
+                    <p class="tak">${movie.rating}/5</p>
                 </div>
             </div>
             <div id="details-r">
@@ -43,8 +43,8 @@ const renderDetails = async () => {
                     <h2 class="details-header">Genres</h2>
                     ${genresHTML}
                 </div>
-                <div id="details-star-raiting">
-                    <h2 class="details-header">Ocena</h2>
+                <div id="details-star-rating">
+                    <h2 class="details-header">Rating</h2>
                     <div class="details-con">
                     <input type="radio" name="stars" id="1star"><label for="1star"></label>
                     <input type="radio" name="stars" id="2star"><label for="2star"></label>
@@ -54,7 +54,7 @@ const renderDetails = async () => {
                     </div>
                 </div>
                 <div id="galdiv">
-                    <h1 id="gal-txt"  class="details-header">Galeria</h1>
+                    <h1 id="gal-txt"  class="details-header">Gallery</h1>
                     <div id="details-gallery">
                         ${galleryHTML}
                     </div>
@@ -71,6 +71,19 @@ const renderDetails = async () => {
                 </div>
             </div>
         </section>
+        <div id="gallery-modal" class="modal">
+            <div class="modal-content">
+                <span id="close-gallery" class="close">&times;</span>
+                <div class="modal-gallery">
+                    ${movie.gallery.map(url => `<img src="${url}" class="modal-img">`).join('')}
+                </div>
+            </div>
+        </div>
+        <div id="image-modal" class="modal">
+            <span id="close-image-modal" class="close">&times;</span>
+            <img id="modal-img" class="modal-img-large" src="" alt="Full View">
+        </div>
+
     `;
 
     container.innerHTML = template;
@@ -78,9 +91,42 @@ const renderDetails = async () => {
     const showMoreButton = document.getElementById('show-more-gallery');
     if (showMoreButton) {
         showMoreButton.addEventListener('click', () => {
+            document.getElementById('gallery-modal').style.display = 'block';
+        });
 
+        document.getElementById('close-gallery').addEventListener('click', () => {
+            document.getElementById('gallery-modal').style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('gallery-modal');
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
         });
     }
+
+    const imageModal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const closeImageModal = document.getElementById('close-image-modal');
+
+    container.querySelectorAll('img').forEach(img => {
+        img.addEventListener('click', () => {
+            modalImg.src = img.src;
+            imageModal.style.display = 'flex';
+        });
+    });
+
+    closeImageModal.addEventListener('click', () => {
+        imageModal.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target === imageModal) {
+            imageModal.style.display = 'none';
+        }
+    });
+
 };
 
 window.addEventListener('DOMContentLoaded', () => renderDetails());

@@ -143,12 +143,16 @@ main
 .browse-by
 {
     display: flex;
+    justify-content: center; 
     align-items: center;
     gap: 10px;
+    width: 100%; 
+    
 }
 .browse-by-container 
 {
     display: flex;
+    margin: auto;
     gap: 10px;
     padding: 5px 10px;
     border: #4684E8 1px solid;
@@ -177,6 +181,8 @@ main
     display: flex;
     align-items: center;
     gap: 10px;
+    width: 100%;
+    padding-top: 1rem;
 }
 
 #movie-search
@@ -512,7 +518,16 @@ main
     font-weight: bold;
     cursor: pointer;
 }
-
+option
+{
+    background-color: #4C91FF;
+    width: 100%;
+}
+option:hover
+{
+    background-color: #275eb6;
+    width: 100%;
+}
     
 @media (max-width: 640px) {
     .grid-image
@@ -666,6 +681,83 @@ main
         text-align: center;
         color: white;
     }
+    .browse-by-container {
+        display: flex;
+        flex-wrap: wrap; 
+        width: 100%;
+        gap: 10px;
+        padding: 5px 10px;
+        border: #4684E8 1px solid;
+        border-radius: 0.8rem;
+    }
+    
+    .browse-by-container select {
+        background: transparent;
+        border: none;
+        color: white;
+        padding: 5px 10px;
+        font-family: monospace;
+        font-size: 14px;
+        outline: none;
+        border-left: #4684E8 1px solid;
+        min-width: 120px;    
+        flex: 1 1 45%;        
+        box-sizing: border-box;
+    }
+    
+    .browse-by-container select:first-child {
+        border-left: none;
+    }
+    .find-movie {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+    }
+
+    .find-movie input {
+        width: 100%;
+    }
+    #year-filter
+    {
+        width: 100%;
+    }
+    
+    .browse-by {
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+        text-align: center;
+        margin: auto;
+        box-sizing: border-box; 
+        width: 100%;
+    
+    }
+    
+    .browse-by-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        padding: 0;
+        width: 100%;
+    }
+    
+
+    .browse-by-container select {
+        border: 1px solid #4684E8;
+        border-radius: 8px;
+        width: 100%;
+        text-align: center;
+
+    }
+
+    .browse-by-container select:first-child {
+        border-left: 1px solid #4684E8;
+    }
+    
+
+    
 }
 
 

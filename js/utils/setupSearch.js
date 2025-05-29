@@ -10,9 +10,12 @@ export function setupSearch(inputSelector, renderFn) {
         return;
     }
 
-    input.addEventListener("input", (e) => {
-        const query = e.target.value;
-        renderFn(query);
+    input.addEventListener("keypress", (e) => {
+        const query = e.target.value.trim();
+        if (e.key === "Enter" && query) {
+            e.preventDefault();
+            renderFn(query);
+        }
     });
 
     renderFn(input.value || "");

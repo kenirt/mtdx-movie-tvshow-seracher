@@ -17,7 +17,21 @@
                 "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-1byny23_c7ffde9f.jpeg",
                 "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-147pz0g_2f360512.jpeg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=5UnjrG_N8hU&pp=ygUlc3RhciB3YXJzIHJldmVuZ2Ugb2YgdGhlIHNpdGggdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=5UnjrG_N8hU&pp=ygUlc3RhciB3YXJzIHJldmVuZ2Ugb2YgdGhlIHNpdGggdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D",
+            "reviews": [
+                {
+                    "author": "John Doe",
+                    "date": "2023-10-01",
+                    "rating": 5,
+                    "comment": "An epic conclusion to the prequel trilogy. The action sequences are breathtaking!"
+                },
+                {
+                    "author": "Jane Smith",
+                    "date": "2023-10-02",
+                    "rating": 4,
+                    "comment": "A great film with some emotional moments. The CGI is top-notch."
+                }
+            ]   
 
         },
         {
@@ -36,7 +50,8 @@
                 "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-1b22tu2_40052cd1.jpeg",
                 "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-11bx731_80816b82.jpeg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=vZ734NWnAHA&pp=ygUqU3RhciBXYXJzOiBFcGlzb2RlIElWIC0gQSBOZXcgSG9wZSB0cmFpbGVy"      
+            "trailer": "https://www.youtube.com/watch?v=vZ734NWnAHA&pp=ygUqU3RhciBXYXJzOiBFcGlzb2RlIElWIC0gQSBOZXcgSG9wZSB0cmFpbGVy",
+            "reviews": []  
 
         },
         {
@@ -55,7 +70,8 @@
                 "https://resizing.flixster.com/MdkcMlDnsiGw8Pplz01ZrEvlXcQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/42013_ai.jpg"
 
             ],
-            "trailer": "https://www.youtube.com/watch?v=FZQvIJxG9Xs&pp=ygUTVGhlIFNoaW5pbmcgdHJhaWxlcg%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=FZQvIJxG9Xs&pp=ygUTVGhlIFNoaW5pbmcgdHJhaWxlcg%3D%3D",
+            "reviews": []
 
         },
         {
@@ -72,7 +88,8 @@
                 "https://fwcdn.pl/webv/95/33/29533/rocky.29533.1.jpg",
                 "https://fwcdn.pl/webv/95/33/29533/rocky.29533.1.jpg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=-Hk-LYcavrw&pp=ygUNUm9ja3kgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=-Hk-LYcavrw&pp=ygUNUm9ja3kgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D",
+            "reviews": []       
 
         
         },
@@ -89,7 +106,8 @@
                 "https://resizing.flixster.com/r6wGLvU7oG8Qv_rEBAE0CNn00i0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5545_i_h9_ae.jpg",
                 "https://resizing.flixster.com/r8EVSJbaGM1NUFQIpGahCEL_N_0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5545_i_h9_ab.jpg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=9l-ViOOFH-s&pp=ygUWYXBvY2FseXBzZSBub3cgdHJhaWxlcg%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=9l-ViOOFH-s&pp=ygUWYXBvY2FseXBzZSBub3cgdHJhaWxlcg%3D%3D",
+            "reviews": []  
 
         },
         {
@@ -108,7 +126,8 @@
                 "https://resizing.flixster.com/1fEHwzvCatr89-ExW_jR8nj2ZWQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ag.jpgg",
                 "https://resizing.flixster.com/RFwgTegsw0KLyo0knn1h4vz_y3k=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ab.jpg"
                 ],
-            "trailer": "https://www.youtube.com/watch?v=nGrW-OR2uDk&pp=ygUWdGhlIHRlcm1pbmF0b3IgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=nGrW-OR2uDk&pp=ygUWdGhlIHRlcm1pbmF0b3IgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D",
+            "reviews": []  
 
         },
         {
@@ -124,7 +143,8 @@
                 "https://resizing.flixster.com/6ghWtK2XfE9PsalLjXdtxCuldrI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859_i_h9_aa.jpg",
                 "https://resizing.flixster.com/UYKfqzTBsYx9PlIPOgJudeyhdLw=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859_i_h11_ab.jpg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=_tq018xnM7w&pp=ygUiTGl2ZSBhbmQgRGllIGluIEwuQS4gbW92aWUgdHJhaWxlcg%3D%3D"      
+            "trailer": "https://www.youtube.com/watch?v=_tq018xnM7w&pp=ygUiTGl2ZSBhbmQgRGllIGluIEwuQS4gbW92aWUgdHJhaWxlcg%3D%3D",
+            "reviews": []  
 
         },
         {
@@ -141,7 +161,8 @@
                 "https://resizing.flixster.com/0y8JACUtzuYLKT4F9fqQOZiG83g=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43177_ac.jpg",
                 "https://resizing.flixster.com/1STGu9OFf_bb-5dtbJlugAbwmNQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43177_af.jpg"
             ],
-            "trailer": "https://www.youtube.com/watch?v=qthqAFdD0qU"      
+            "trailer": "https://www.youtube.com/watch?v=qthqAFdD0qU",
+            "reviews": []
 
         }
     ]

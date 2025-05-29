@@ -67,7 +67,22 @@ nav ul li a:hover
     transition: .2s;
     
 }
- 
+.home {
+    display: block;
+    text-align: center;
+ }
+ .home h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ .home h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #4C91FF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
 #search
 {
     background-color: white;
@@ -81,6 +96,7 @@ nav ul li a:hover
 main
 {
     background-color: rgb(17, 19, 23);
+    padding-top: 2%;
     min-height: 100vh;
 }
 
@@ -133,7 +149,6 @@ main
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-top: 2%;
     color: white;
     font-family: monospace;
     font-size: 15px;
@@ -143,16 +158,13 @@ main
 .browse-by
 {
     display: flex;
-    justify-content: center; 
     align-items: center;
     gap: 10px;
-    width: 100%; 
     
 }
 .browse-by-container 
 {
     display: flex;
-    margin: auto;
     gap: 10px;
     padding: 5px 10px;
     border: #4684E8 1px solid;
@@ -176,41 +188,42 @@ main
     display: none;
 }
 
-.find-movie
-{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    padding-top: 1rem;
-}
 
-#movie-search
-{
-    border: 1px solid #4684E8;
-    padding: 8px 12px;
-    background-color: transparent;
-    text-align: center;
+
+.button {
+    border: none;
     color: white;
-    border-radius: 0.5rem;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
     font-family: monospace;
     font-size: 14px;
-    width: 12vw;
+    cursor: pointer;
+    transition-duration: .2s;
 }
-#movie-search::placeholder
-{
+
+.button1 {
+    background-color: rgb(17, 19, 23);
     color: white;
-    opacity: 1; 
+    border: 1px solid #4684E8;
+    border-radius: 0.5rem;
+}
+  
+.button1:hover {
+    background-color: #4C91FF;
+    color: #ffffff;
+}
+
+#search-prompt
+{
+    padding: 20px 0;
 }
  /* details */
  .movie-page
 {
-    
     display: flex;
-    
 }
-
-
 #details-pos
 {
     width: 30%;
@@ -222,8 +235,6 @@ main
     display: flex;
     flex-direction: column;
     align-items: center;
-    
-
 }
 #details-pos button
 {
@@ -235,10 +246,7 @@ main
     color: white;
     margin-right: 1%;
     border-radius: 0.8rem;
-    margin-top: 0.5rem
-
-
-    
+    margin-top: 0.5rem    
 }
 #details-pos .button
 {

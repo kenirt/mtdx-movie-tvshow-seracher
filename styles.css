@@ -289,6 +289,9 @@ main
     padding-left: 20px; 
     text-align: left;
     padding-top: 1%;
+    padding-left: 10%;
+    padding-right: 10%;
+    
 
 }
 .details-con
@@ -302,8 +305,6 @@ main
 }
 #details-about
 {
-    padding-left: 10%;
-    padding-right: 10%;
     margin-top: 3%;
 
 
@@ -323,8 +324,6 @@ main
 }
 #details-genres
 {
-    padding-left: 10%;
-    padding-right: 10%;
     margin-top: 1rem;
 
 }
@@ -345,8 +344,6 @@ main
 
 #details-star-rating {
     direction: rtl; 
-    padding-left: 10%;
-    padding-right: 10%;
 }
 #details-star-rating input {
     display: none;
@@ -372,10 +369,7 @@ main
 }
 
 
-#details-review{
-    padding-left: 10%;
-    padding-right: 10%;
-}
+
 #details-gallery {
     display: flex;
     flex-wrap: wrap;
@@ -415,16 +409,10 @@ main
     cursor: pointer;
     text-align: center;
 }
-#gal-txt
-{
-    padding-left: 10%;
-}
 
-#details-review
-{
 
-}
-#title-c
+
+#user-c
 {
     width: 100%;
     height: 1.5vw;
@@ -458,7 +446,7 @@ main
     margin: 1rem;
     
 }
-#comment-c
+#review-c
 {
     width: 100%;        
     height: 7vw;
@@ -471,7 +459,7 @@ main
     margin-top: 1%;
 
 }
-#comment-c::placeholder
+#review-c::placeholder
 {
     color: white;
 
@@ -556,7 +544,27 @@ option:hover
     background-color: #275eb6;
     width: 100%;
 }
+.details-review-post{
     
+    background-color: #1D1F23;
+    padding: 20px;
+    border-radius: 0.8rem;
+    border: #2E3033 1px solid;
+    margin-top: 1%;
+}
+.review-header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1%;
+
+}
+.review-rating img
+{
+    width: 16px;
+    height: 16px;
+}
 @media (max-width: 640px) {
     .grid-image
     {
@@ -681,7 +689,7 @@ option:hover
         font-size: 1.5rem;
     }
 
-    #title-c, #comment-c {
+    #user-c, #review-c {
         font-size: 4vw;
         height: auto;
     }
@@ -784,7 +792,12 @@ option:hover
     .browse-by-container select:first-child {
         border-left: 1px solid #4684E8;
     }
-    
+    .review-header
+    {
+        flex-direction: column;
+        align-items: center;
+
+    }
 
     
 }

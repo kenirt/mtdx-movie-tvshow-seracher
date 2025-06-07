@@ -5,11 +5,7 @@
 
 export function setupSearch(inputSelector, renderFn) {
     const input = document.querySelector(inputSelector);
-    if (!input) {
-        console.warn(`Search input not found: ${inputSelector}`);
-        return;
-    }
-
+    
     input.addEventListener("keypress", (e) => {
         const query = e.target.value.trim();
         if (e.key === "Enter" && query) {

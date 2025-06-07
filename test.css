@@ -1,0 +1,43 @@
+header {
+  background-color: #161619; /* Or a similar dark background color */
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px; /* Adjust the logo size as needed */
+  height: auto;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 5px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: white;
+}
+
+.search-bar button {
+  background-color: #41b256; /* Green color */
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.user-profile a {
+  color: white;
+  text-decoration: none;
+}

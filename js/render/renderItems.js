@@ -1,62 +1,143 @@
 import { filterAndSortByTitle, filterByGenre, filterByYear, sortByRating, sortOther } from '../utils/filter.js';
 
 /**
- * @param {string} url - The API endpoint to fetch items.
+ * @param {object} url - The API endpoint to fetch items.
  * @param {string} query - The search query.
  * @param {HTMLElement} container - The DOM element to render into.
- * @param {string} typeName - Optional name for the item type ("movie", "show", etc.).
  * @param {function} renderFn - Optional custom render function.
- * @param {string} [typeName="item"] - The type of items to render, defaults to "item".
  * @param {object} filters - Optional filters to apply to the items.
  */
 
-export async function renderItemsQuery(url, query, container, typeName = "item", renderFn = null) {
+
+const url = {
+    mv: "http://localhost:3000/movies",
+    tv: "http://localhost:3000/tvshows"
+};
+
+const fetchData = async (type) => {
+    let items = [];
+
+    try {
+        if (type === 'tv') {
+            const res = await fetch(url.tv);
+            items = await res.json();
+        } else if (type === 'mv') {
+            const res = await fetch(url.mv);
+            items = await res.json();
+        } else {
+            const [tvRes, mvRes] = await Promise.all([
+                fetch(url.tv),
+                fetch(url.mv)
+            ]);
+            const [tvItems, mvItems] = await Promise.all([
+                tvRes.json(),
+                mvRes.json()
+            ]);
+            items = [...tvItems, ...mvItems];
+        }
+        return items;
+
+        } catch (error) {
+            console.error('Error fetching data:', error);
+            return null;
+        }
+};
+
+function defaultRender(item) {
+    
+    const div = document.createElement("div");
+    div.className = "item-container";
+    div.onclick = function () {
+        window.location.href = `details.html?id=${item.id}`;
+    };
+
+
+    const img = document.createElement("img");
+    img.src = item.poster || ""; 
+    img.onerror = function () {
+        console.warn(`Poster not found for item with ID: ${item.id}`);
+        this.alt = "Poster not available";
+        this.srcset = "";
+    };
+    img.alt = item.title;
+    const title = document.createElement("h2");
+    title.textContent = item.title;
+
+    div.appendChild(img);
+    div.appendChild(title);
+
+    return div;
+}
+
+function searchbarRender(item) {
+    const div = document.createElement("div");
+    div.className = "search-item-container";
+    div.onclick = function () {
+        window.location.href = `details.html?id=${item.id}`;
+    };
+    div.innerHTML = `
+        <div class="search-item">
+            <div class="search-item-poster">
+                <img src="${item.poster}" alt="${item.title}">
+            </div>
+            <div class="search-item-details">
+                <h2>${item.title}</h2>
+                <p>${item.year}</p>
+            </div>
+        </div>
+    `;
+    return div;
+}
+
+export async function renderItemsQuery(query, container, renderFn = 0, limit = 0, type = "") {
     if (!url || !container) {
         console.error("URL or container is not defined.");
         return;
     }
 
-    if (!typeName) {
-        console.warn("Type name is not defined. Defaulting to 'item'.");
-        typeName = "item";
-    }
-
     try {
-        const res = await fetch(url);
-        const items = await res.json();
-        const filtered = filterAndSortByTitle(items, query);
+        const items = await fetchData(type);
 
+        const filteredAll = filterAndSortByTitle(items, query)
+        const filtered = limit > 0 ? filteredAll.slice(0, limit) : filteredAll;
+        
+        const ShowAllButton = document.createElement("button");
+        ShowAllButton.className = "search-item-container search-results-button";
+        ShowAllButton.type = "submit";
+        ShowAllButton.setAttribute("aria-label", `See all results for ${query}`);
+        ShowAllButton.innerHTML = `<p>See all results for "${query}"</p>`;
+        
         container.innerHTML = "";
+        
         if (filtered.length === 0) {
-            container.textContent = `There were no matches for your search term.`;
+            container.appendChild(ShowAllButton);
             return;
         }
 
         filtered.forEach(item => {
-            const element = renderFn ? renderFn(item) : defaultRender(item);
+            const element = renderFn > 0 ? searchbarRender(item) : defaultRender(item);
             container.appendChild(element);
         });
 
+        if (renderFn > 0) {
+            container.appendChild(ShowAllButton);
+        };
     } catch (err) {
         console.error(err);
-        container.textContent = `There were no matches for your search term.`;
     }
 }
 
-export async function renderItemsFilters(url, filters = {}, container, typeName = "item", renderFn = null) {
+
+export async function renderItemsFilters(filters = {}, container, type = "") {
     if (!url || !container) {
         console.error("URL or container is not defined.");
         return;
     }
 
-    if (!typeName) {
-        console.warn("Type name is not defined. Defaulting to 'item'.");
-        typeName = "item";
-    }
-
     try {
-        const res = await fetch(url);
-        const items = await res.json();
+        const items = await fetchData(type);
+
+
 
         let filteredItems = items;
 
@@ -84,7 +165,7 @@ export async function renderItemsFilters(url, filters = {}, container, typeName 
         }
 
         filteredItems.forEach(item => {
-            const element = renderFn ? renderFn(item) : defaultRender(item);
+            const element = defaultRender(item);
             container.appendChild(element);
         });
 
@@ -94,24 +175,3 @@ export async function renderItemsFilters(url, filters = {}, container, typeName 
     }
 }
 
-function defaultRender(item) {
-    
-    const div = document.createElement("div");
-    div.className = "movie-c";
-    div.onclick = function () {
-        window.location.href = `details.html?id=${item.id}`;
-    };
-
-
-    const img = document.createElement("img");
-    img.src = item.poster || ""; 
-    img.alt = item.title;
-
-    const title = document.createElement("h2");
-    title.textContent = item.title;
-
-    div.appendChild(img);
-    div.appendChild(title);
-
-    return div;
-}

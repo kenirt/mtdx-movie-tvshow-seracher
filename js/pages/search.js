@@ -6,12 +6,16 @@ function getQueryParam(name) {
     return params.get(name);
 }
 
-const container = document.querySelector(".movies");
+const container = document.querySelector(".all-search-results");
 
 window.addEventListener('DOMContentLoaded', () => {
-    document.getElementById("search-prompt").textContent = 'Showing matches for "' + getQueryParam('query') + '"';
-    const query = getQueryParam('query');
+    document.getElementById("search-prompt").textContent = 'Showing matches for "' + getQueryParam('q') + '"';
+    const query = getQueryParam('q');
+    const type = getQueryParam('t');
+    console.log("Search query:", query);
+    console.log("Search type:", type);
+
     if (query) {
-        renderItemsQuery("http://localhost:3000/movies", query, container, "movie");
+        renderItemsQuery(query, container, 0, 0, type);
     }
 });

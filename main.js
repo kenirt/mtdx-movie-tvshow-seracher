@@ -1,59 +1,38 @@
+import { detectColorScheme, toggleColorScheme} from "./js/utils/colorScheme.js";
 import { renderItemsQuery} from "./js/render/renderItems.js";
 
-// helper functions to toggle dark mode
-function enableDarkMode() {
-	document.body.classList.add('dark-mode');
-	localStorage.setItem('theme', 'dark');
-}
-function disableDarkMode() {
-	document.body.classList.remove('dark-mode');
-	localStorage.setItem('theme', 'light');
-}
-
-// determines a new users dark mode preferences
-function detectColorScheme() {
-	// default to the light theme
-	let theme = 'light';
-
-	// check localStorage for a saved 'theme' variable. if it's there, the user has visited before, so apply the necessary theme choices
-	if (localStorage.getItem('theme')) {
-		theme = localStorage.getItem('theme');
-	}
-	// if it's not there, check to see if the user has applied dark mode preferences themselves in the browser
-	else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-		theme = 'dark';
-	}
-
-	// if there is no preference set, the default of light will be used. apply accordingly
-	theme === 'dark' ? enableDarkMode() : disableDarkMode();
-}
-
-
-function myFunction() {
-    let x = document.getElementById("nav1");
-    let searchbar = document.getElementById("search");
-
-    if (x.className === "nav1") {
-        x.className = "nav2";
-        console.log("tak");
-        searchbar.style.display = "block";
-    } else {
-        x.className = "nav1";
-        searchbar.style.display = "none";
+async function renderItems(query, container, type) {
+    try {
+      if (query.length === 0) {
+        return false; // No query to render
+      }
+      container.classList.remove("hidden");
+      container.setAttribute("height", "25rem"); // Set a fixed height for the container
+      const success = await renderItemsQuery(query, container, 3, 3, type);
+      container.removeAttribute("height"); // Remove height attribute after rendering
+      if (!success) {
+          console.error("Failed to render items for query:", query);
+          return false;
+      }
+      return true; // Successfully rendered items
+    } catch (error) {
+      console.error("Error rendering items in searchbar results container:", error);
+      return false;
     }
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", async() => {
   detectColorScheme();
 
-  // Toggle dark mode based on user preference
-  document.getElementById('theme-toggle').addEventListener('click', () => {
-    localStorage.getItem('theme') === 'light' ? enableDarkMode() : disableDarkMode();
-  });
+  toggleColorScheme(document.getElementById("theme-toggle"));
 
   // Add scroll class to body when scrolled
   window.addEventListener("scroll", () => {
     document.body.classList.toggle("scroll", window.scrollY > 0);
+  });
+
+  window.addEventListener("scroll", () => {
+    document.body.classList.toggle("scrolled", window.scrollY > 200);
   });
 
   const navOpenButton = document.getElementById("nav-open-button");
@@ -74,14 +53,12 @@ document.addEventListener("DOMContentLoaded", () => {
     navOpenButton.blur(); // Remove focus from the button
   });
 
-
-
-
+  // Setup category dropdown
   const categoryOptions = document.querySelectorAll(".category-item");
   const categorySelected = document.getElementById("category-selected");
   const optionsContainer = document.getElementById("category-options");
   const toggleButton = document.getElementById("category-select-button");
-  const arrowIcon = document.querySelectorAll(".arrow-icon");
+  const arrowIcon = document.querySelectorAll("#category-select-button .arrow-icon");
 
   // Toggle dropdown
   toggleButton.addEventListener("click", () => {
@@ -114,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const currentQuery = searchQuery.value.trim();
       if (currentQuery.length > 0) {
         searchContainer.classList.remove("hidden");
-        renderItemsQuery(currentQuery, searchContainer, 1, 3, value); // use updated category
+        renderItemsQuery(currentQuery, searchContainer, 3, 3, value); // use updated category
       }
     });
   });
@@ -128,7 +105,8 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       }
   });
-    
+  
+  // Setup search form
   const form = document.getElementById("nav-search-form");
 
   form.addEventListener("focusin", () => {
@@ -151,32 +129,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (query) {
       const encodedQuery = encodeURIComponent(query);
-      if (category) {
-        const encodedCategory = encodeURIComponent(category);
-        window.location.href = `/search.html?t=${encodedCategory}&q=${encodedQuery}`;
-      } else {
-        window.location.href = `/search.html?q=${encodedQuery}`;
-      }
+      window.location.href = category ? `/find.html?t=${encodeURIComponent(category)}&q=${encodedQuery}` : `/find.html?q=${encodedQuery}`;
     }
   });
 
+  form.addEventListener("keypress", function(e) {
+    if (e.key === "Enter" && searchQuery.value.trim() === "") {
+      const category = categorySelected.getAttribute("data-value");
+      window.location.href = category ? `/find.html?t=${encodeURIComponent(category)}` : `/find.html`;
+    }
+  });
+      
+  // Setup dynamic search results
   const searchQuery = document.getElementById("search");
   const searchContainer = document.getElementById("search-results-container");
 
-  searchQuery.addEventListener("input", (e) => {
+  searchQuery.addEventListener("input", async(e) => {
     const query = e.target.value.trim();
     const category = categorySelected.getAttribute("data-value");
-    if (query.length > 0) {
-      searchContainer.classList.remove("hidden");
-      renderItemsQuery(query, searchContainer, 1, 3, category);
-    } else {
-      searchContainer.innerHTML = ""; // Clear results if query is too short
+    const success = await renderItems(query, searchContainer, category);
+    if (!success) {
+      searchContainer.classList.add("hidden");
+      searchContainer.innerHTML = "";
     }
   });
   document.addEventListener("click", (e) => {
     if (!searchContainer.contains(e.target) && !searchQuery.contains(e.target)) {
       searchContainer.classList.add("hidden");
-      //searchContainer.innerHTML = ""; // Clear results when clicking outside
     } else {
       searchContainer.classList.remove("hidden");
     }

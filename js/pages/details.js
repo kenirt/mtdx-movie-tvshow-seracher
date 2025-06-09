@@ -128,8 +128,49 @@ const renderDetails = (container, item) => {
                 </div>
             </div>
             <div class="details-bottom">
+                <button class="show-popup">Add a review</button>
+                <div class="make-review-container">
+                    <div class="make-review-box">
+                        <div class="review-left">
+                            <div class="review-poster">
+                                <img src="${item.poster}" alt="${item.title}">
+                            </div>
+                            <div id="details-star-rating">
+                                <h2 class="details-header">Rating</h2>
+                                <div class="details-con">
+                                    <input type="radio" name="stars" id="1star" value="5"><label for="1star"></label>
+                                    <input type="radio" name="stars" id="2star" value="4"><label for="2star"></label>
+                                    <input type="radio" name="stars" id="3star" value="3"><label for="3star"></label>
+                                    <input type="radio" name="stars" id="4star" value="2"><label for="4star"></label>
+                                    <input type="radio" name="stars" id="5star" value="1"><label for="5star"></label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-right">
+                                    <h1>${item.title} <span>(${item.year})</span></h1>
+                                    <form>
+                                        <input type="text" id="user-name" name="user" placeholder="User name:"><br>
+                                        <textarea id="review-c" name="review" placeholder="Review:"></textarea><br>
+                                        <input type="submit" value="Submit" id="com-sub">
+                                    </form>
+                                    <button type="button" class="close-btn">Close</button>
+                                </div>
+                            </div>
+                        </div>
+
                 <div id="reviews-container"></div>
             </div>
+            <div id="details-review">
+                            
+
+               
+            </div>
+            <div id="reviews-section">
+                <h2 class="details-header">User Reviews</h2>
+                <div id="reviews-list"></div>
+            </div>
+
+
                     
         </section>
     `;
@@ -155,7 +196,10 @@ const renderDetails = (container, item) => {
         genreButton.href = `find.html?t=${encodeURIComponent(item.itemType === "Movie" ? "mv" : "tv")}&g=${encodeURIComponent(genre)}`;
         document.getElementById('details-genres').appendChild(genreButton);
     });
-        
+
+    
+    
+    
     
 
      
@@ -214,7 +258,18 @@ window.addEventListener('DOMContentLoaded', async () => {
     });
     const reviewsContainer = document.getElementById('reviews-container');
     renderReviews(reviews, reviewsContainer, id);
-    
+    const showPopupBtn = document.querySelector('.show-popup');
+    const popupContainer = document.querySelector('.make-review-container');
+    const closePopupBtn = document.querySelector('.close-btn');
+
+    showPopupBtn.addEventListener('click', () => {
+        popupContainer.classList.add('active');
+    });
+
+    closePopupBtn.addEventListener('click', () => {
+        popupContainer.classList.remove('active');
+    });
+
     window.addEventListener('hashchange', () => {
         if (location.hash === "#trailer") {
             showTrailerModal(item.trailer);

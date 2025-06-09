@@ -16,9 +16,12 @@ export function renderReviews(reviews, container, tragetId) {
         const card = document.createElement('div');
         card.className = 'review-card';
         card.innerHTML = `
-        <div class="review-author">${r.author}</div>
+        <div class="review-header">
+            <div class="review-author">${r.author}</div>
+            ${renderStars(r.rating)}
+        </div>
+
         <div class="review-date">${r.date}</div>
-        ${renderStars(r.rating)}
         <div class="review-text">${r.text}</div>
         `;
         previewSection.appendChild(card);

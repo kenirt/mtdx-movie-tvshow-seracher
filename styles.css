@@ -1429,7 +1429,7 @@ main
     background: var(--item-background);
     box-shadow: var(--main-shadow);
     border-radius: 0.5rem;
-    padding: 1rem;
+    padding: 1.5rem;
     color: var(--text-color);
     line-height: 1.4rem;
     width: 65vw;
@@ -1437,10 +1437,14 @@ main
 
     
 }
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
 .review-author {
     font-weight: bold;
-    margin-bottom: 0.25rem;
     color: var(--primary-color);
 }
 
@@ -1448,6 +1452,8 @@ main
     font-size: 0.8rem;
     color: var(--text-color-secondary);
     margin-bottom: 0.5rem;
+    text-align: left;
+
 }
 
 #see-all-reviews-btn {

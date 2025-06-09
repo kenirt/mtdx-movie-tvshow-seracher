@@ -1539,7 +1539,7 @@ main
 }
 
 .show-popup {
-  padding: 14px 32px;
+  padding: 14px 15px;
   background: #6e78ff;
   border: none;
   border-radius: 8px;
@@ -1549,13 +1549,13 @@ main
   cursor: pointer;
   transition: background 0.3s ease;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
 }
 
 .show-popup:hover {
   background: #5a65e0;
 }
 
-/* Kontener na popup */
 .make-review-container {
   position: fixed;
   top: 0;
@@ -1577,7 +1577,6 @@ main
   pointer-events: auto;
 }
 
-/* Sam popup */
 .make-review-box {
     background: var(--item-background);
     box-shadow: var(--main-shadow);
@@ -1713,7 +1712,7 @@ background: #5a65e0;
 .details-header {
   font-size: 15px;
   font-weight: 600;
-  color: #333;
+  color: var(--text-color);
 }
 #details-star-rating {
     direction: rtl; 

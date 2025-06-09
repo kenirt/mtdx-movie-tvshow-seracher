@@ -1,13 +1,18 @@
 function renderStars(rating) {
-    const fullStars = '★'.repeat(rating);
-    const emptyStars = '☆'.repeat(5 - rating);
+    const fullStars = '★'.repeat(rating || 0);
+    const emptyStars = '☆'.repeat(5 - (rating || 0));
     return `<div class="review-stars">${fullStars}${emptyStars}</div>`;
 }
 
-export function renderReviews(reviews, container, tragetId) {
+export function renderReviews(reviews, container, itemId) {
     container.innerHTML = '';
 
-    const filtered = reviews.filter(r => r.tragetId === tragetId);
+    const filtered = reviews.filter(r => r.itemId === itemId); 
+    if (filtered.length === 0) {
+        container.innerHTML = '<p>No reviews yet.</p>';
+        return;
+    }
+
     const previewSection = document.createElement('div');
     previewSection.className = 'reviews-preview';
 
@@ -16,13 +21,13 @@ export function renderReviews(reviews, container, tragetId) {
         const card = document.createElement('div');
         card.className = 'review-card';
         card.innerHTML = `
-        <div class="review-header">
-            <div class="review-author">${r.author}</div>
-            ${renderStars(r.rating)}
-        </div>
-
-        <div class="review-date">${r.date}</div>
-        <div class="review-text">${r.text}</div>
+            <div class="review-header">
+                <div class="review-author">${r.author}</div>
+                ${renderStars(r.rating)}
+            </div>
+            <div class="review-date">${r.date}</div>
+            <div class="review-text">${r.text}</div>
+ sequester
         `;
         previewSection.appendChild(card);
     });
@@ -56,10 +61,10 @@ function showAllReviewsModal(reviews) {
         const card = document.createElement('div');
         card.className = 'review-card';
         card.innerHTML = `
-        <div class="review-author">${r.author}</div>
-        <div class="review-date">${r.date}</div>
-        ${renderStars(r.rating)}
-        <div class="review-text">${r.text}</div>
+            <div class="review-author">${r.author}</div>
+            <div class="review-date">${r.date}</div>
+            ${renderStars(r.rating)}
+            <div class="review-text">${r.text}</div>
         `;
         modalContent.appendChild(card);
     });

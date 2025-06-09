@@ -502,6 +502,38 @@
       "text": "Jako że przeczytałem oryginalną powieść Mario Puzo, jestem mile zaskoczony, jak wiernie i z odpowiednim klimatem została ona zaadaptowana. Niemniej jednak, jestem nieco rozczarowany sposobem, w jaki przedstawiono Lucę Brasiego — w książce był on uosobieniem tyrana, natomiast w filmie ukazano go jako otyłego, nieco śmiesznego głupca. Na plus zasługuje natomiast fakt, że w filmie nie poświęcono zbyt wiele czasu romanzowi Lucy, co moim zdaniem wyszło całości na korzyść.",
       "date": "2025-06-02",
       "rating": 5
+    },
+    {
+      "itemId": "mv-1",
+      "author": "asd",
+      "text": "asd",
+      "date": "2025-06-09",
+      "rating": null,
+      "id": 4
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Dodanie recenzji",
+      "text": "adsasd",
+      "date": "2025-06-09",
+      "rating": 1,
+      "id": 5
+    },
+    {
+      "itemId": "mv-1",
+      "author": "asdads",
+      "text": "asd",
+      "date": "2025-06-09",
+      "rating": null,
+      "id": 6
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Przykładowa recenzja",
+      "text": "Ti hest przykładowa recenzja",
+      "date": "2025-06-09",
+      "rating": null,
+      "id": 7
     }
   ]
 }

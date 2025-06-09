@@ -14,7 +14,7 @@ function showTrailerModal(url) {
     closeBtn.onclick = () => {
         modal.remove();
         history.replaceState(null, null, " ");
-    }
+    };
 
     const iframe = document.createElement('iframe');
     iframe.src = url;
@@ -45,7 +45,8 @@ async function fetchItem(id) {
         const item = await res.json();
         return {
             ...item,
-            itemType: itemType};
+            itemType: itemType
+        };
     } catch (error) {
         console.error('Error fetching item:', error);
         return null;
@@ -65,7 +66,8 @@ async function fetchReviews(itemId) {
         return [];
     }
 }
-const renderDetails = (container, item) => {
+
+const renderDetails = (container, item, id) => {
     const template = `
         <section class="details">
             <div class="details-top">
@@ -79,7 +81,7 @@ const renderDetails = (container, item) => {
                             <span class="details-subtitle"><p>${item.itemType}</p><p>${item.runtime}</p><p>${item.certification}</p></span>
                         </div>
                         <label class="details-rating-container">
-                            <svg class="icon" width="24" height="24" version="1.0" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" enable-background="new 0 0 64 64" xml:space="preserve" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill="#231F20" d="M62.799,23.737c-0.47-1.399-1.681-2.419-3.139-2.642l-16.969-2.593L35.069,2.265 C34.419,0.881,33.03,0,31.504,0c-1.527,0-2.915,0.881-3.565,2.265l-7.623,16.238L3.347,21.096c-1.458,0.223-2.669,1.242-3.138,2.642 c-0.469,1.4-0.115,2.942,0.916,4l12.392,12.707l-2.935,17.977c-0.242,1.488,0.389,2.984,1.62,3.854 c1.23,0.87,2.854,0.958,4.177,0.228l15.126-8.365l15.126,8.365c0.597,0.33,1.254,0.492,1.908,0.492c0.796,0,1.592-0.242,2.269-0.72 c1.231-0.869,1.861-2.365,1.619-3.854l-2.935-17.977l12.393-12.707C62.914,26.68,63.268,25.138,62.799,23.737z"></path></g></svg>
+                            <svg class="icon" width="24" height="24" version="1.0" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" enable-background="new 0 0 64 64" xml:space="preserve" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill="#231F20" d="M62.799,23.737c-0.47-1.399-1.681-2.419-3.139-2.642l-16.969-2.593L35.069,2.265 C34.419,0.881,33.03,0,31.504,0c-1.527,0-2.915,0.881-3.565,2.265l-7.623,16.238L3.347,21.096c-1.458,0.223-2.669,1.242-3.138,2.642 c-0.469,1.4-0.115,2.942,0.916,4l12.392,12.707l-2.935,17.977c-0.242,1.488,0.389,2.984,1.62,3.854 c1.23,0.87,2.854,0.958,4.177,0.228l15.126-8.365l15.126,8.365c0.597,0.33,1.254,0.492,1.908,0.492c0.796,0,1.592-0.242,2.269-0.720 c1.231-0.869,1.861-2.365,1.619-3.854l-2.935-17.977l12.393-12.707C62.914,26.68,63.268,25.138,62.799,23.737z"></path></g></svg>
                             <span>${item.rating}</span>
                         </label>
                     </div>
@@ -143,35 +145,26 @@ const renderDetails = (container, item) => {
                                     <input type="radio" name="stars" id="3star" value="3"><label for="3star"></label>
                                     <input type="radio" name="stars" id="4star" value="2"><label for="4star"></label>
                                     <input type="radio" name="stars" id="5star" value="1"><label for="5star"></label>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="review-right">
-                                    <h1>${item.title} <span>(${item.year})</span></h1>
-                                    <form>
-                                        <input type="text" id="user-name" name="user" placeholder="User name:"><br>
-                                        <textarea id="review-c" name="review" placeholder="Review:"></textarea><br>
-                                        <input type="submit" value="Submit" id="com-sub">
-                                    </form>
-                                    <button type="button" class="close-btn">Close</button>
                                 </div>
                             </div>
                         </div>
-
+                        <div class="review-right">
+                            <h1>${item.title} <span>(${item.year})</span></h1>
+                            <form id="review-form">
+                                <input type="text" id="user-name" name="user" placeholder="User name:"><br>
+                                <textarea id="review-c" name="review" placeholder="Review:"></textarea><br>
+                                <input type="submit" value="Submit" id="com-sub">
+                            </form>
+                            <button type="button" class="close-btn">Close</button>
+                        </div>
+                    </div>
+                </div>
                 <div id="reviews-container"></div>
-            </div>
-            <div id="details-review">
-                            
-
-               
             </div>
             <div id="reviews-section">
                 <h2 class="details-header">User Reviews</h2>
-                <div id="reviews-list"></div>
+                < этим id="reviews-list"></div>
             </div>
-
-
-                    
         </section>
     `;
 
@@ -196,71 +189,30 @@ const renderDetails = (container, item) => {
         genreButton.href = `find.html?t=${encodeURIComponent(item.itemType === "Movie" ? "mv" : "tv")}&g=${encodeURIComponent(genre)}`;
         document.getElementById('details-genres').appendChild(genreButton);
     });
-
-    
-    
-    
-    
-
-     
-    /*
-    await loadReviews();
-
-    const form = container.querySelector('form');
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        const doc = {
-            itemId: parseInt(id),
-            author: form.user.value.trim(),
-            review: form.review.value.trim(),
-            date: new Date().toISOString().split('T')[0],
-            rating: parseInt(document.querySelector('input[name="stars"]:checked')?.value) || null
-        };
-
-        if (!doc.author || !doc.review) {
-            alert('Please fill in both fields.');
-            return;
-        }
-
-        try {
-            await fetch('http://localhost:3000/reviews', {
-                method: 'POST',
-                body: JSON.stringify(doc),
-                headers: { 'Content-Type': 'application/json' }
-            });
-
-            alert('Review submitted!');
-            form.reset();
-            await loadReviews();
-        } catch (err) {
-            console.error('Error submitting review:', err);
-            alert('Something went wrong. Try again later.');
-        }
-    });
-    */
 };
 
 window.addEventListener('DOMContentLoaded', async () => {
     const id = new URLSearchParams(window.location.search).get('id');
     const container = document.getElementById('details-container');
     const item = await fetchItem(id);
-    const galleryHTML = item.gallery.map((url, index) => ({url, index}))
+    const galleryHTML = item.gallery.map((url, index) => ({ url, index }));
     if (!item) {
         container.innerHTML = '<p>Item not found.</p>';
         return;
     }
     const reviews = await fetchReviews(id);
-    renderDetails(container, item);
+    renderDetails(container, item, id);
     createGallery(galleryHTML, {
-    previewContainerSelector: '#details-gallery-grid',
-    openButtonSelector: '#gallery-button'
+        previewContainerSelector: '#details-gallery-grid',
+        openButtonSelector: '#gallery-button'
     });
     const reviewsContainer = document.getElementById('reviews-container');
     renderReviews(reviews, reviewsContainer, id);
+
     const showPopupBtn = document.querySelector('.show-popup');
     const popupContainer = document.querySelector('.make-review-container');
     const closePopupBtn = document.querySelector('.close-btn');
+    const form = document.querySelector('#review-form');
 
     showPopupBtn.addEventListener('click', () => {
         popupContainer.classList.add('active');
@@ -268,6 +220,46 @@ window.addEventListener('DOMContentLoaded', async () => {
 
     closePopupBtn.addEventListener('click', () => {
         popupContainer.classList.remove('active');
+        form.reset(); 
+    });
+
+    
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const doc = {
+            itemId: id,
+            author: form.user.value.trim(),
+            text: form.review.value.trim(), 
+            date: new Date().toISOString().split('T')[0],
+            rating: parseInt(document.querySelector('input[name="stars"]:checked')?.value) || null
+        };
+
+        if (!doc.author || !doc.text) {
+            alert('Please fill in both fields.');
+            return;
+        }
+
+        try {
+            const response = await fetch('http://localhost:3000/reviews', {
+                method: 'POST',
+                body: JSON.stringify(doc),
+                headers: { 'Content-Type': 'application/json' }
+            });
+
+            if (!response.ok) {
+                throw new Error('Failed to submit review');
+            }
+
+            alert('Review submitted!');
+            form.reset();
+            popupContainer.classList.remove('active'); 
+            const updatedReviews = await fetchReviews(id); 
+            renderReviews(updatedReviews, reviewsContainer, id);
+        } catch (err) {
+            console.error('Error submitting review:', err);
+            alert('Something went wrong. Try again later.');
+        }
     });
 
     window.addEventListener('hashchange', () => {

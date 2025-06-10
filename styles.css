@@ -2088,6 +2088,33 @@ background: #5a65e0;
     {
         text-align: c;
     }
+    .details-info-bottom {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        width: 100%;
+            gap: 1rem; 
+    }
+    .details-buttons-container {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+    .details-button {
+        display: flex;
+        gap: 0.25rem;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        background: none;
+        border: none;
+        color: var(--text-color);
+        padding: 0.5rem 1rem;
+        text-decoration: none;
+        pointer-events: all;
+        cursor: pointer;
+    }
+
 }
 
       

@@ -1,6 +1,7 @@
 import { createGallery } from '../utils/setupGallery.js';
 import { renderReviews } from '../utils/setupReviews.js';
 
+
 function showTrailerModal(url) {
     const modal = document.createElement('div');
     modal.className = 'trailer-modal';

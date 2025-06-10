@@ -480,60 +480,44 @@
   ],
   "reviews": [
     {
-      "id": 1,
-      "tragetId": "mv-1",
-      "author": "Jan Kowalski",
-      "text": "Litwo! Ojczyzno moja! ty jesteś jak zdrowie. Ile cię trzeba cenić, ten tylko się dowie, Kto cię stracił. Dziś piękność twą w całej ozdobie Widzę i opisuję, bo tęsknię po tobie",
-      "date": "2025-02-02",
-      "rating": 4
-    },
-    {
-      "id": 2,
-      "targetId": "mv-2",
-      "author": "Arizona Guy",
-      "text": "Najlepsza część star warsów!!!!!",
-      "date": "2025-06-02",
-      "rating": 5
-    },
-    {
-      "id": 3,
-      "targetId": "mv-3",
-      "author": "Antonio Z",
-      "text": "Jako że przeczytałem oryginalną powieść Mario Puzo, jestem mile zaskoczony, jak wiernie i z odpowiednim klimatem została ona zaadaptowana. Niemniej jednak, jestem nieco rozczarowany sposobem, w jaki przedstawiono Lucę Brasiego — w książce był on uosobieniem tyrana, natomiast w filmie ukazano go jako otyłego, nieco śmiesznego głupca. Na plus zasługuje natomiast fakt, że w filmie nie poświęcono zbyt wiele czasu romanzowi Lucy, co moim zdaniem wyszło całości na korzyść.",
-      "date": "2025-06-02",
-      "rating": 5
+      "itemId": "mv-1",
+      "author": "Julisz Cesar-donatello",
+      "text": "Anakin nie zrobił nic złego",
+      "date": "2025-06-10",
+      "rating": 5,
+      "id": 1
     },
     {
       "itemId": "mv-1",
-      "author": "asd",
-      "text": "asd",
-      "date": "2025-06-09",
+      "author": "Włodzimierz Biały",
+      "text": "Imo najlepsza część Star Warsów w ogólę",
+      "date": "2025-06-10",
+      "rating": null,
+      "id": 2
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Kid",
+      "text": "MASTAH SKYWOLKA THERE TEW MAANY OF DEM WOT ARE WE GOING TE DEW",
+      "date": "2025-06-10",
+      "rating": 3,
+      "id": 3
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Palpatine",
+      "text": "Jo",
+      "date": "2025-06-10",
       "rating": null,
       "id": 4
     },
     {
       "itemId": "mv-1",
-      "author": "Dodanie recenzji",
-      "text": "adsasd",
-      "date": "2025-06-09",
-      "rating": 1,
-      "id": 5
-    },
-    {
-      "itemId": "mv-1",
       "author": "asdads",
-      "text": "asd",
-      "date": "2025-06-09",
+      "text": "asdasd",
+      "date": "2025-06-10",
       "rating": null,
-      "id": 6
-    },
-    {
-      "itemId": "mv-1",
-      "author": "Przykładowa recenzja",
-      "text": "Ti hest przykładowa recenzja",
-      "date": "2025-06-09",
-      "rating": null,
-      "id": 7
+      "id": 5
     }
   ]
 }

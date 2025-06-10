@@ -1456,16 +1456,18 @@ main
 
 }
 
-#see-all-reviews-btn {
+#show-more-reviews-btn {
     align-self: flex-start;
     padding: 0.5rem 1rem;
     background: var(--primary-color);
     color: var(--background-color);
     border-radius: 0.5rem;
     cursor: pointer;
+    border: none;
+    
 }
 
-#see-all-reviews-btn:hover {
+#show-more-reviews-btn:hover {
     background: var(--select-color);
     color: var(--text-color);
 }
@@ -1538,22 +1540,21 @@ main
 
 }
 
-.show-popup {
-  padding: 14px 15px;
-  background: #6e78ff;
-  border: none;
-  border-radius: 8px;
-  color: #fff;
-  font-size: 16px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 
+.show-popup {
+    align-self: flex-start;
+    padding: 0.5rem 1rem;
+    background: var(--primary-color);
+    color: var(--background-color);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: none;
+    
 }
 
 .show-popup:hover {
-  background: #5a65e0;
+    background: var(--select-color);
+    color: var(--text-color);
 }
 
 .make-review-container {
@@ -1712,7 +1713,7 @@ background: #5a65e0;
 .details-header {
   font-size: 15px;
   font-weight: 600;
-  color: var(--text-color);
+  color: #333;
 }
 #details-star-rating {
     direction: rtl; 

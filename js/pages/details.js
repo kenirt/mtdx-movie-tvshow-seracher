@@ -163,7 +163,7 @@ const renderDetails = (container, item, id) => {
             </div>
             <div id="reviews-section">
                 <h2 class="details-header">User Reviews</h2>
-                < этим id="reviews-list"></div>
+                <div id="reviews-list"></div>
             </div>
         </section>
     `;

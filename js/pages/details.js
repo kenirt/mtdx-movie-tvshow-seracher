@@ -1,5 +1,5 @@
-import { createGallery } from '../utils/setupGallery.js';
-import { renderReviews } from '../utils/setupReviews.js';
+import { renderGallery } from '../render/renderGallery.js';
+import { renderReviews } from '../render/renderReviews.js';
 
 
 function showTrailerModal(url) {
@@ -203,7 +203,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     }
     const reviews = await fetchReviews(id);
     renderDetails(container, item, id);
-    createGallery(galleryHTML, {
+    renderGallery(galleryHTML, {
         previewContainerSelector: '#details-gallery-grid',
         openButtonSelector: '#gallery-button'
     });

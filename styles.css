@@ -1756,7 +1756,13 @@ background: #5a65e0;
     }
 
     .details-info {
-        padding: 1rem 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: 
+    padding: 1rem;
+
     }
 
     .details-info-header {
@@ -1945,10 +1951,7 @@ background: #5a65e0;
         padding: 1rem;
     }
 
-    .details-info {
-        padding: 1rem 0;
-        
-    }
+   
 
     .details-info-header {
         flex-direction: column;
@@ -2093,7 +2096,7 @@ background: #5a65e0;
         flex-direction: column; 
         align-items: center;
         width: 100%;
-            gap: 1rem; 
+        gap: 1rem; 
     }
     .details-buttons-container {
         display: flex;

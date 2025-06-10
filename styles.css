@@ -1037,16 +1037,15 @@ main
 .details-info-header {
     display: flex;
     flex-direction: column;
-    align-items: center;      /* Centrowanie w poziomie */
-    justify-content: center;  /* Centrowanie w pionie, jeśli potrzebne */
+    align-items: flex-start;
+    justify-content: center;
     gap: 1rem;
-    text-align: center;       /* Centrowanie tekstu */
+
 }
 
 
 .details-rating-container {
     line-height: normal;
-    text-align: center;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -1175,11 +1174,10 @@ main
 }
 
 .details-info-bottom {
-        display: flex;
-        flex-direction: column; 
-        align-items: center;
-        width: 100%;
-        gap: 1rem; 
+    display: flex;
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: space-between; 
 }
 .details-buttons-container {
     display: flex;

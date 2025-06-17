@@ -1,0 +1,522 @@
+{
+  "movies": [
+    {
+      "id": "mv-1",
+      "title": "Star Wars Revenge of the Sith",
+      "year": 2005,
+      "certification": "PG-13",
+      "director": "George Lucas",
+      "writers": [
+        "George Lucas"
+      ],
+      "stars": [
+        "Ewan McGregor",
+        "Natalie Portman",
+        "Hayden Christensen",
+        "Ian McDiarmid"
+      ],
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "runtime": "2h 20m",
+      "rating": 4.2,
+      "description": "The saga is complete. \n The evil Darth Sidious enacts his final plan for unlimited power – and the heroic Jedi Anakin Skywalker must choose a side.",
+      "poster": "https://preview.redd.it/star-wars-episode-iii-revenge-of-the-sith-20th-anniversary-v0-avbfwrkjbble1.jpeg?width=1080&crop=smart&auto=webp&s=f4a49244466a16f2977f1c243c8ceef551003b03",
+      "gallery": [
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-5ek0sk_36e06a2b.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/ep3-q1_5144c5f1.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-20mos3_c91a6687.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-kg4hl_d2cd17fe.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-cqvj57_fe5995b0.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-1byny23_c7ffde9f.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-147pz0g_2f360512.jpeg"
+      ],
+      "trailer": "https://www.youtube.com/embed/5UnjrG_N8hU?si=oHe56LZQi2JibcBk"
+    },
+    {
+      "id": "mv-2",
+      "title": "Star Wars: Episode IV - A New Hope",
+      "year": 1977,
+      "certification": "PG",
+      "director": "George Lucas",
+      "writers": [
+        "George Lucas"
+      ],
+      "stars": [
+        "Mark Hamill",
+        "Harrison Ford",
+        "Carrie Fisher",
+        "Peter Cushing"
+      ],
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "runtime": "2h 1m",
+      "rating": 4.2,
+      "description": "A long time ago in a galaxy far, far away…\n Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+      "poster": "https://i.etsystatic.com/13843833/r/il/46784b/2365711696/il_570xN.2365711696_kixy.jpg",
+      "gallery": [
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-bkcjdd_b540a1c5.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-au50ek_8be18099.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-au50ek_8be18099.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-18l94wp_4d722fcd.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-1b22tu2_40052cd1.jpeg",
+        "https://lumiere-a.akamaihd.net/v1/images/open-uri20150608-27674-11bx731_80816b82.jpeg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=vZ734NWnAHA&pp=ygUqU3RhciBXYXJzOiBFcGlzb2RlIElWIC0gQSBOZXcgSG9wZSB0cmFpbGVy"
+    },
+    {
+      "id": "mv-3",
+      "title": "The Shining",
+      "certification": "R",
+      "director": "Stanley Kubrick",
+      "writers": [
+        "Stanley Kubrick",
+        "Diane Johnson"
+      ],
+      "stars": [
+        "Jack Nicholson",
+        "Shelley Duvall",
+        "Scatman Crothers",
+        "Danny Lloyd"
+      ],
+      "year": 1980,
+      "genre": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": "2h 26m",
+      "rating": 4.2,
+      "description": "The Shining is a 1980 horror film produced and directed by Stanley Kubrick, co-written with novelist Diane Johnson.\n It is based on Stephen King's 1977 novel of the same name. The film stars Jack Nicholson, Shelley Duvall, Scatman Crothers, and Danny Lloyd.",
+      "poster": "https://polishposter.com/4776/3640.jpg",
+      "gallery": [
+        "https://resizing.flixster.com/c7CuleK1hg54j6c06bACE4VfUNE=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/42013_at.jpg",
+        "https://resizing.flixster.com/lcFAcHU4aWSXKYqo_Z4VuXPXLVc=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/42013_ar.jpg",
+        "https://resizing.flixster.com/lTZwLSVwKOqRc7KIyikXxVVRnbY=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/42013_an.jpg",
+        "https://resizing.flixster.com/kIbDZl3lSTGFxNz-IVzabAd3InA=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p40_i_h10_ad.jpg",
+        "https://resizing.flixster.com/MdkcMlDnsiGw8Pplz01ZrEvlXcQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/42013_ai.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=FZQvIJxG9Xs&pp=ygUTVGhlIFNoaW5pbmcgdHJhaWxlcg%3D%3D"
+    },
+    {
+      "id": "mv-4",
+      "title": "Rocky",
+      "year": 1976,
+      "certification": "PG",
+      "director": "John G. Avildsen",
+      "writers": [
+        "Sylvester Stallone"
+      ],
+      "stars": [
+        "Sylvester Stallone",
+        "Talia Shire",
+        "Burt Young",
+        "Carl Weathers"
+      ],
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "1h 59m",
+      "rating": 4.2,
+      "description": "A small-time Philadelphia boxer gets a supremely rare chance to fight the world heavyweight champion in a bout in which he strives to go the distance for his self-respect.",
+      "poster": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1616926810530-MB8X1WVN16T6X9YNBLL8/Polish-movie-posters-rocky-thegodfather-apocalypsenow-alienandaliens-taxidriver-termiantor-poland-cinema-sabukaru-online-magazine-tokyo3.jpg?format=750w",
+      "gallery": [
+        "https://fwcdn.pl/webv/95/33/29533/rocky.29533.1.jpg",
+        "https://wallpapercat.com/w/full/8/3/6/70325-2560x1699-desktop-hd-rocky-wallpaper-photo.jpg",
+        "https://fwcdn.pl/webv/95/33/29533/rocky.29533.1.jpg",
+        "https://fwcdn.pl/webv/95/33/29533/rocky.29533.1.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=-Hk-LYcavrw&pp=ygUNUm9ja3kgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D"
+    },
+    {
+      "id": "mv-5",
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "certification": "R",
+      "director": "Francis Ford Coppola",
+      "writers": [
+        "Francis Ford Coppola",
+        "John Milius",
+        "Michael Herr"
+      ],
+      "stars": [
+        "Martin Sheen",
+        "Marlon Brando",
+        "Robert Duvall",
+        "Frederic Forrest"
+      ],
+      "genre": [
+        "War",
+        "Drama"
+      ],
+      "runtime": "2h 33m",
+      "rating": 4.2,
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god",
+      "poster": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1616927393513-UD64I5TNTL9HHHUBS7RG/Polish-movie-posters-rocky-thegodfather-apocalypsenow-alienandaliens-taxidriver-termiantor-poland-cinema-sabukaru-online-magazine-tokyo14.jpg?format=750w",
+      "gallery": [
+        "https://resizing.flixster.com/3MIBiWMI8JwmDKRDY_exCTbjZ-c=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5545_v_h10_ai.jpg",
+        "https://resizing.flixster.com/r6wGLvU7oG8Qv_rEBAE0CNn00i0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5545_i_h9_ae.jpg",
+        "https://resizing.flixster.com/r8EVSJbaGM1NUFQIpGahCEL_N_0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5545_i_h9_ab.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=9l-ViOOFH-s&pp=ygUWYXBvY2FseXBzZSBub3cgdHJhaWxlcg%3D%3D"
+    },
+    {
+      "id": "mv-6",
+      "title": "TERMINATOR",
+      "certification": "R",
+      "year": 1984,
+      "director": "James Cameron",
+      "writers": [
+        "James Cameron",
+        "Gale Anne Hurd"
+      ],
+      "stars": [
+        "Arnold Schwarzenegger",
+        "Linda Hamilton",
+        "Michael Biehn",
+        "Paul Winfield"
+      ],
+      "genre": [
+        "Sci-Fi",
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": "1h 47m",
+      "rating": 4.2,
+      "description": "A cyborg assassin from the future attempts to find and kill a young woman who is destined to give birth to a warrior that will lead a resistance to save humankind from extinction.",
+      "poster": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1616928403573-LD89WHB9HU0Z7PV4C3E7/Polish-movie-posters-rocky-thegodfather-apocalypsenow-alienandaliens-taxidriver-termiantor-poland-cinema-sabukaru-online-magazine-tokyo38.jpeg?format=750w",
+      "gallery": [
+        "https://resizing.flixster.com/-Z1-Lf0lr2fVf5WOH-00k6QWp0M=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_aj.jpg",
+        "https://resizing.flixster.com/NPzSwzKYSfK-g8qX5nGT5UNGPm8=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ai.jpg",
+        "https://resizing.flixster.com/pdxaVsXM1vWENyf4kB0gyf_-VfI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_af.jpg",
+        "https://resizing.flixster.com/v4Fn3jQfIzER6lZoYuMh1w7qZ8E=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ah.jpg",
+        "https://resizing.flixster.com/1fEHwzvCatr89-ExW_jR8nj2ZWQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ag.jpgg",
+        "https://resizing.flixster.com/RFwgTegsw0KLyo0knn1h4vz_y3k=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/929_ab.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=nGrW-OR2uDk&pp=ygUWdGhlIHRlcm1pbmF0b3IgdHJhaWxlctIHCQmNCQGHKiGM7w%3D%3D"
+    },
+    {
+      "id": "mv-7",
+      "title": "Live and Die in L.A.",
+      "year": 1985,
+      "certification": "R",
+      "director": "William Friedkin",
+      "writers": [
+        "Gerald Petievich"
+      ],
+      "stars": [
+        "William Petersen",
+        "Willem Dafoe",
+        "John Pankow",
+        "Debra Feuer"
+      ],
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "1h 56m",
+      "rating": 4.2,
+      "description": "A fearless Secret Service agent will stop at nothing to bring down the counterfeiter who killed his partner.",
+      "poster": "https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/1616927147961-NL85UJE185O6RQVL2WH6/Polish-movie-posters-rocky-thegodfather-apocalypsenow-alienandaliens-taxidriver-termiantor-poland-cinema-sabukaru-online-magazine-tokyo10.jpg?format=750w",
+      "gallery": [
+        "https://resizing.flixster.com/Thy-LBnRy4sKEPxBSCk51NUvH4k=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859_k_h6_aa.jpg",
+        "https://resizing.flixster.com/6ghWtK2XfE9PsalLjXdtxCuldrI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859_i_h9_aa.jpg",
+        "https://resizing.flixster.com/UYKfqzTBsYx9PlIPOgJudeyhdLw=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859_i_h11_ab.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=_tq018xnM7w&pp=ygUiTGl2ZSBhbmQgRGllIGluIEwuQS4gbW92aWUgdHJhaWxlcg%3D%3D"
+    },
+    {
+      "id": "mv-8",
+      "title": "The Godfather",
+      "year": 1972,
+      "certification": "R",
+      "director": "Francis Ford Coppola",
+      "writers": [
+        "Mario Puzo",
+        "Francis Ford Coppola"
+      ],
+      "stars": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan",
+        "Diane Keaton"
+      ],
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "2h 55m",
+      "rating": 4.9,
+      "description": "Widely regarded as one of the greatest films of all time, this mob drama, based on Mario Puzo's novel of the same name, focuses on the powerful Italian-American crime family of Don Vito Corleone (Marlon Brando). When the don's youngest son, Michael (Al Pacino), reluctantly joins the Mafia, he becomes involved in the inevitable cycle of violence and betrayal. Although Michael tries to maintain a normal relationship with his wife, Kay (Diane Keaton), he is drawn deeper into the family business.",
+      "poster": "https://resizing.flixster.com/tbJPD7rUmmmcLn-2ndPvLOzIns8=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6326_p_v13_be.jpg",
+      "gallery": [
+        "https://resizing.flixster.com/zqoBkXFfZMkPpDcsTJvfMwK0PY4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6326_i_h8_ab.jpg",
+        "https://resizing.flixster.com/oX-U0NRKb8_3JgBcstlrVsnT3n8=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6326_i_h10_af.jpg",
+        "https://resizing.flixster.com/0y8JACUtzuYLKT4F9fqQOZiG83g=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43177_ac.jpg",
+        "https://resizing.flixster.com/1STGu9OFf_bb-5dtbJlugAbwmNQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43177_af.jpg"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=qthqAFdD0qU"
+    }
+  ],
+  "tvshows": [
+    {
+      "id": "tv-1",
+      "title": "Breaking Bad",
+      "year": 2008,
+      "certification": "TV-MA",
+      "director": "Vince Gilligan",
+      "writers": [
+        "Vince Gilligan"
+      ],
+      "stars": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn",
+        "Dean Norris"
+      ],
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": "5 seasons (62 episodes)",
+      "rating": 4.9,
+      "description": "A high school chemistry teacher turned methamphetamine manufacturer partners with a former student to secure his family's financial future.",
+      "poster": "https://m.media-amazon.com/images/I/91RNSMNJlsL._AC_SL1500_.jpg",
+      "gallery": [
+        "https://resizing.flixster.com/DbEg9fhUOomxKD3UfftAErhhpb4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185846_i_h10_ac.jpg",
+        "https://resizing.flixster.com/SpeB6DD1Oawk-FhodOd8WyPWxPc=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185846_i_h10_ab.jpg"
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=HhesaQXLuRY"
+    },
+    {
+      "id": "tv-2",
+      "title": "Game of Thrones",
+      "year": 2011,
+      "certification": "TV-MA",
+      "director": "David Benioff, D.B. Weiss",
+      "writers": [
+        "David Benioff",
+        "D.B. Weiss"
+      ],
+      "stars": [
+        "Emilia Clarke",
+        "Kit Harington",
+        "Peter Dinklage",
+        "Lena Headey"
+      ],
+      "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": "8 seasons (73 episodes)",
+      "rating": 4.8,
+      "description": "Nine noble families fight for control over the mythical land of Westeros, while an ancient enemy returns after being dormant for millennia.",
+      "poster": "https://resizing.flixster.com/tgbdTLCTP00kA0hWfjpgPwzXTpg=/206x305/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8553063_b_v13_ax.jpg",
+      "gallery": [
+        "https://resizing.flixster.com/uKPle_9-cdGzCNymb4-62V_mdow=/fit-in/705x460/v2/https://resizing.flixster.com/ibNe5EbcIbQ9ZfhAgkynude_rPQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTIyNTA2OTcud2VicA==",
+        "https://resizing.flixster.com/fyoXhvWYVgsmkJG4rvTJ_A8u1EI=/fit-in/705x460/v2/https://resizing.flixster.com/atq0-IwGfJXSn5vrdEJgAkZ2u1U=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTIyNTA3MDMud2VicA==",
+        "https://resizing.flixster.com/tm6OYABRHq0lTyM00LTiWJvOSqQ=/fit-in/705x460/v2/https://resizing.flixster.com/6eV1J9Nq3Bk4pjIsEFUQWqrylaU=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTE2OTYwNjEud2VicA=="
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=KPLWWIOCOOQ"
+    },
+    {
+      "id": "tv-3",
+      "title": "Stranger Things",
+      "year": 2016,
+      "certification": "TV-14",
+      "director": "The Duffer Brothers",
+      "writers": [
+        "The Duffer Brothers"
+      ],
+      "stars": [
+        "Winona Ryder",
+        "David Harbour",
+        "Finn Wolfhard",
+        "Millie Bobby Brown"
+      ],
+      "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "runtime": "4 seasons (34 episodes)",
+      "rating": 4.7,
+      "description": "A group of young friends in a small town uncover a series of supernatural mysteries and government conspiracies.",
+      "poster": "https://resizing.flixster.com/xUp-5UDw5IyRC2k8Q9EoW7w_m1s=/206x305/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12991665_b_v8_aa.jpg",
+      "gallery": [
+        "https://resizing.flixster.com/ZmGj2nZO54SaJyQBht52e95lf8I=/fit-in/705x460/v2/https://resizing.flixster.com/r37gQt7ujK8AcNLZe2lC94bLwis=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTE2NjM5NzQud2VicA==",
+        "https://resizing.flixster.com/6DucLWckddHyCH8xqWjoCdeOeLQ=/fit-in/705x460/v2/https://resizing.flixster.com/NjNcUderWj7L_6JJX0eMX6lgnvE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTE2NjM5NzMud2VicA==",
+        "https://resizing.flixster.com/UK9oaufjyGy_bF_TRgfRQOUv4As=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12991665_i_h10_aa.jpg"
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=XWxyRG_tckY"
+    },
+    {
+      "id": "tv-4",
+      "title": "The Crown",
+      "year": 2016,
+      "certification": "TV-MA",
+      "director": "Peter Morgan",
+      "writers": [
+        "Peter Morgan"
+      ],
+      "stars": [
+        "Claire Foy",
+        "Olivia Colman",
+        "Matt Smith",
+        "Vanessa Kirby"
+      ],
+      "genre": [
+        "Biography",
+        "Drama"
+      ],
+      "runtime": "5 seasons (50 episodes)",
+      "rating": 4.6,
+      "description": "The story of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+      "poster": "https://resizing.flixster.com/Furw9iQT-P6FQCaiwMNEghoILzg=/206x305/v2/https://resizing.flixster.com/sJSEb1QY4O3YgTdyy9R9ssGPr-g=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjMwMmVkYzAtYmRiMy00YzkyLWI1YTItMjQyYTE0OTNjZjY3LmpwZw==",
+      "gallery": [
+        "https://resizing.flixster.com/EDyvwOkHMyWHKKMpybrmbMZL3iM=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12792950_b_h8_aa.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVppAwZEXl85LL_8lUE8hhqxePcU5IltDYpg&s",
+        "https://hbz.h-cdn.co/assets/16/40/1600x1185/gallery-1475588425-the-crown-1.jpg"
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=JWnn8gJ9_9w"
+    },
+    {
+      "id": "tv-5",
+      "title": "The Mandalorian",
+      "year": 2019,
+      "certification": "TV-14",
+      "director": "Jon Favreau",
+      "writers": [
+        "Jon Favreau"
+      ],
+      "stars": [
+        "Pedro Pascal",
+        "Gina Carano",
+        "Carl Weathers",
+        "Giancarlo Esposito"
+      ],
+      "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": "2 seasons (16 episodes)",
+      "rating": 4.5,
+      "description": "After the fall of the Empire, a lone bounty hunter makes his way through the outer reaches of the galaxy, earning a living by taking on dangerous jobs.",
+      "poster": "https://resizing.flixster.com/4B-buxM5QHl5QdV1_ifkvUhSzvs=/206x305/v2/https://resizing.flixster.com/TLJc3iq4eAJSxA4bQVjoWLc5TyQ=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvZDU5MmNjYTMtZThiNC00NGRkLWFhNDctMmM1NzRiNTM0NDA1LmpwZw==",
+      "gallery": [
+        "https://resizing.flixster.com/_Ph0hJG_FWgvR7NxuLa6EwVdUD8=/fit-in/705x460/v2/https://resizing.flixster.com/mlfpKyAst78A9XkjKObn1fqzTAI=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTIzOTQwNDgud2VicA==",
+        "https://resizing.flixster.com/n1OnE7e79frn2KY98EoNh5eaq8M=/fit-in/705x460/v2/https://resizing.flixster.com/7pGJeWloUQVO0HJEh0pVo-LMVA8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRNVUxUSVVTRTIzMzAxNzkud2VicA==",
+        "https://resizing.flixster.com/RCpiL1ig95kxnxTUuazc1F9koEQ=/fit-in/705x460/v2/https://resizing.flixster.com/h8bG99eznTk95ZpQEp2CrbnFbzo=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYTAwNDA4MTktNTE3ZS00MzYwLWIyZWEtMmRmN2FjODQ1YjVmLmpwZw=="
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=8YjFbM8m9s8"
+    },
+    {
+      "id": "tv-6",
+      "title": "The Witcher",
+      "year": 2019,
+      "certification": "TV-MA",
+      "director": "Lauren Schmidt Hissrich",
+      "writers": [
+        "Lauren Schmidt Hissrich"
+      ],
+      "stars": [
+        "Henry Cavill",
+        "Freya Allan",
+        "Anya Chalotra",
+        "Joey Batey"
+      ],
+      "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": "2 seasons (16 episodes)",
+      "rating": 4.4,
+      "description": "Geralt of Rivia, a mutated monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.",
+      "poster": "https://resizing.flixster.com/6dSw4xBjbDvrrHSl9gt0tcov0qU=/206x305/v2/https://resizing.flixster.com/M38VVEAlTMQsngkj6B-aZPRxX-Q=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMGM5OWM1NDktODgwOC00MzdkLWJmNDUtMTkwNTBlZmRjN2IxLmpwZw==",
+      "gallery": [
+        "https://ew.com/thmb/p-1rNz5bsU6D1QgaQT2z0ytwwlI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/thewitcher_101-2000-e191d3eaba5346b08f5111b3b05826da.jpg",
+        "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.imdb.com%2Ftitle%2Ftt5180504%2F&psig=AOvVaw3ZrG2EZVJ26gWI8Cl3sQ9a&ust=1749640572361000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPCWvJnd5o0DFQAAAAAdAAAAABAL",
+        "https://img.mensxp.com/media/content/2019/Dec/the-witcher-tv-show-is-an-accurate-adaptation-of-the-series-1400x653-1576923161.jpg"
+      ],
+      "trailer": "https://www.youtube.com/embed/watch?v=ndl1W4ltcmg"
+    }
+  ],
+  "reviews": [
+    {
+      "itemId": "mv-1",
+      "author": "Julisz Cesar-donatello",
+      "text": "Anakin nie zrobił nic złego",
+      "date": "2025-06-10",
+      "rating": 5,
+      "id": 1
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Włodzimierz Biały",
+      "text": "Imo najlepsza część Star Warsów w ogólę",
+      "date": "2025-06-10",
+      "rating": null,
+      "id": 2
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Kid",
+      "text": "MASTAH SKYWOLKA THERE TEW MAANY OF DEM WOT ARE WE GOING TE DEW",
+      "date": "2025-06-10",
+      "rating": 3,
+      "id": 3
+    },
+    {
+      "itemId": "mv-1",
+      "author": "Palpatine",
+      "text": "Jo",
+      "date": "2025-06-10",
+      "rating": null,
+      "id": 4
+    },
+    {
+      "itemId": "mv-1",
+      "author": "asdads",
+      "text": "asdasd",
+      "date": "2025-06-10",
+      "rating": null,
+      "id": 5
+    },
+    {
+      "itemId": "tv-1",
+      "author": "Jessie",
+      "text": "Jo JO Jo Jo Jo Jo",
+      "date": "2025-06-10",
+      "rating": 5,
+      "id": 6
+    },
+    {
+      "itemId": "mv-1",
+      "author": "asdasdasadsasdasdasdasd",
+      "text": "Dodaniekomentarzaasdaasd",
+      "date": "2025-06-10",
+      "rating": null,
+      "id": 7
+    },
+    {
+      "itemId": "mv-5",
+      "author": "litwaApolakipsa wspaniałą",
+      "text": "apokalipsa wspoaniala",
+      "date": "2025-06-10",
+      "rating": 5,
+      "id": 8
+    }
+  ]
+}

@@ -12,17 +12,20 @@ export function filterAndSortByTitle(items, query) {
         });
 }
 
-export function filterByGenre(items, genre) {
-    if (!genre || genre === "all") return items;
+export function filterByGenre(items, genreSet) {
+    if (!genreSet || genreSet.size === 0) return items;
+
+
+    let checker = (arr, target) => target.every(v => arr.includes(v));
 
     return items.filter(item =>
-        Array.isArray(item.genre) &&
-        item.genre.some(g => g.toLowerCase() === genre.toLowerCase())
+        item.genre && item.genre.length > 0 &&
+        checker(item.genre.map(g => g.toLowerCase()), Array.from(genreSet).map(g => g.toLowerCase()))
     );
 }
 
 export function filterByYear(items, year) {
-    if (!year || year === "all") return items;
+    if (!year || year === "") return items;
 
     if (year === "2020s") {
         return items.filter(item => item.year >= 2020 && item.year < 2030);
@@ -42,28 +45,28 @@ export function filterByYear(items, year) {
     if (year === "1970s") {
         return items.filter(item => item.year >= 1970 && item.year < 1980);
     }
-}
-
-export function sortByRating(items, order) {
-    if (order === "asc") {
-        return items.sort((a, b) => (a.rating || 0) - (b.rating || 0));
-    }
-    if (order === "desc") {
-        return items.sort((a, b) => (b.rating || 0) - (a.rating || 0));
+    if (year === "1960s") {
+        return items.filter(item => item.year >= 1960 && item.year < 1970);
     }
 }
 
-export function sortOther(items, order) {
-    if (order === "year-asc") {
-        return items.sort((a, b) => a.year - b.year);
-    }
-    if (order === "year-desc") {
-        return items.sort((a, b) => b.year - a.year);
-    }
-    if (order === "title-asc") {
+export function sortItems(items, sortBy) {
+    if (!sortBy || sortBy === "") {
         return items.sort((a, b) => a.title.localeCompare(b.title));
     }
-    if (order === "title-desc") {
+    if (sortBy === "title-desc") {
         return items.sort((a, b) => b.title.localeCompare(a.title));
+    }
+    if (sortBy === "year-asc") {
+        return items.sort((a, b) => a.year - b.year);
+    }
+    if (sortBy === "year-desc") {
+        return items.sort((a, b) => b.year - a.year);
+    }
+    if (sortBy === "rating-asc") {
+        return items.sort((a, b) => a.rating - b.rating);
+    }
+    if (sortBy === "rating-desc") {
+        return items.sort((a, b) => b.rating - a.rating);
     }
 }
